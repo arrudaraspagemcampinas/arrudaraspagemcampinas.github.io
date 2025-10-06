@@ -1,0 +1,235 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FAF9F6;
+  color: #212121;
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* HERO */
+.hero {
+  background-color: #6D4C41;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: 300;
+}
+
+/* BOTÃO WHATSAPP */
+.whatsapp-button {
+  background-color: #25D366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+  background-color: #1ebe5d;
+}
+
+/* SEÇÕES */
+section {
+  padding: 40px 20px;
+  background-color: #fff;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #6D4C41;
+  margin-bottom: 20px;
+}
+
+/* LISTA DE SERVIÇOS */
+.service-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.service-list li {
+  background-color: #6D4C41;
+  color: #FAF9F6;
+  padding: 15px 20px;
+  width: 200px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  text-align: center;
+  transition: background-color 0.3s ease;
+  cursor: default;
+}
+
+.service-list li:hover {
+  background-color: #A9746E;
+  color: #3E2723;
+}
+
+.services h2 {
+  text-align: center;
+}
+
+/* GALERIA CARROSSEL */
+.carrossel-container {
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto; /* centraliza */
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+.carrossel-slide {
+  display: none;
+  text-align: center;
+}
+
+.carrossel-slide img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  cursor: pointer;
+  user-select: none;
+}
+
+.carrossel-slide.active {
+  display: block;
+}
+
+/* Botões de seta */
+.seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(109, 76, 65, 0.7);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  user-select: none;
+  transition: background-color 0.3s ease;
+  z-index: 10;
+}
+
+.seta:hover {
+  background-color: rgba(109, 76, 65, 1);
+}
+
+.seta.esquerda {
+  left: 10px;
+}
+
+.seta.direita {
+  right: 10px;
+}
+
+/* CTA */
+.cta {
+  background-color: #FAF9F6;
+  text-align: center;
+  border: 2px dashed #6D4C41;
+  border-radius: 10px;
+  padding: 30px 20px;
+}
+
+.cta h3 {
+  font-size: 1.6rem;
+  color: #6D4C41;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #212121;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* BOTÃO WHATSAPP FLUTUANTE */
+.floating-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 64px;
+  height: 64px;
+  background-color: #25D366;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.floating-whatsapp:hover {
+  background-color: #1ebe5d;
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0
+.4);  
+}
